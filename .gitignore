@@ -1,0 +1,31 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+*.log
+logs/
+# Creo session files that may appear when testing
+trail.txt*
+std.out
+
+# No Creo models, drawings or templates in this repository: use PTC's sample parts or your own (see README.md)
+*.prt
+*.prt.[0-9]*
+*.asm
+*.asm.[0-9]*
+*.drw
+*.drw.[0-9]*
+*.frm
+*.frm.[0-9]*
+*.gph
+*.gph.[0-9]*
+
+# Made from your own Creo installation by tools/gen-interop.ps1
+lib/
+
+# Drawing library: your own data
+drawings.db*
+library-config.json
+_index/

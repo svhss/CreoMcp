@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.*" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Never the VB API: the library works without Creo. -->
+    <ProjectReference Include="..\CreoMcp.Core\CreoMcp.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="CreoMcp.Tests" />
+  </ItemGroup>
+</Project>

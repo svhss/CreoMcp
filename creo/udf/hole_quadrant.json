@@ -1,0 +1,16 @@
+{
+  "description": "Straight through hole on a flat face, placed by its distances to two side references (PTC's VB API example UDF). Creates a group with the HOLE, two datum axes and a datum point.",
+  "length_unit": "inch",
+  "scale": "same_dims",
+  "quadrant": "required",
+  "references": [
+    { "prompt": "embedding surface?", "type": "plane", "description": "The flat face the hole goes into (a geom:surface from list_references)." },
+    { "prompt": "right surface", "type": "plane", "description": "First side reference: a plane perpendicular to the face; the hole's first distance is measured from it." },
+    { "prompt": "front surface", "type": "plane", "description": "Second side reference: a plane perpendicular to the face and to the first one; the second distance is measured from it." }
+  ],
+  "variant_dimensions": [],
+  "notes": [
+    "With scale same_dims the hole has diameter 1 and lies 4 and 4 from the side references (model units). Set the real diameter and distances afterwards with set_dimension on the returned dimensions: the diameter dimension is the hole diameter, the two linear ones are the distances.",
+    "quadrant: a point on the face, on the side of both side references where the hole should be, e.g. [10, 4, 10] for the +X/+Z side of a face at Y = 4."
+  ]
+}

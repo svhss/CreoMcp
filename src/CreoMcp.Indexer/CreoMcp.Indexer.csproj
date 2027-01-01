@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>creomcp-index</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Serilog.Extensions.Logging" Version="9.*" />
+    <PackageReference Include="Serilog.Sinks.File" Version="7.*" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CreoMcp.Core\CreoMcp.Core.csproj" />
+    <ProjectReference Include="..\CreoMcp.Library\CreoMcp.Library.csproj" />
+    <ProjectReference Include="..\CreoMcp.VbApi\CreoMcp.VbApi.vbproj" />
+  </ItemGroup>
+</Project>

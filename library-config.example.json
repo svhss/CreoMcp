@@ -1,0 +1,14 @@
+{
+  // Copy to library-config.json (not in Git) and fill in your folders.
+  "database": "C:\\CreoMcpWork\\library\\drawings.db",
+  // "quality": "newest_standard" gives the drawings of a folder priority; any other text is only shown.
+  "sources": [
+    { "root": "Y:\\<PROJECT FOLDER>", "tags": ["<project>"], "quality": "good" }
+  ],
+  // Compared with the full path. No customer data that must not be used.
+  "exclude": ["*\\old\\*", "*\\archive\\*", "*confidential*"],
+  // Drawings of larger parts are skipped (20 when left out).
+  "maxPartMb": 20,
+  // Title block fields whose value is stored (material, surface, general tolerance). Of the others only the name is stored.
+  "titleBlockValueFields": ["<MATERIAL PARAMETER>", "<SURFACE PARAMETER>"]
+}

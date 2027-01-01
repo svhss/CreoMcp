@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>CreoMcp.Host</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" Version="2.5.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.*" />
+    <PackageReference Include="Serilog.Extensions.Hosting" Version="9.*" />
+    <PackageReference Include="Serilog.Sinks.File" Version="7.*" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.*" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CreoMcp.Core\CreoMcp.Core.csproj" />
+    <ProjectReference Include="..\CreoMcp.Library\CreoMcp.Library.csproj" />
+    <ProjectReference Include="..\CreoMcp.VbApi\CreoMcp.VbApi.vbproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="CreoMcp.Tests" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+* text=auto
+*.dll binary
+*.prt binary
+*.asm binary
+*.drw binary
+*.gph binary
+*.png binary
+*.step binary

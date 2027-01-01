@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CreoMcp.Core/CreoMcp.Core.csproj" />
+    <Project Path="src/CreoMcp.Host/CreoMcp.Host.csproj" />
+    <Project Path="src/CreoMcp.Indexer/CreoMcp.Indexer.csproj" />
+    <Project Path="src/CreoMcp.Library/CreoMcp.Library.csproj" />
+    <Project Path="src/CreoMcp.VbApi/CreoMcp.VbApi.vbproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CreoMcp.Tests/CreoMcp.Tests.csproj" />
+  </Folder>
+</Solution>

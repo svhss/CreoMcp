@@ -1,0 +1,2809 @@
+{
+    "about":  "Members vbapi_get may call (read only). Made by tools/make-vbapi-allowlist.ps1 from lib/Interop.pfcls.dll; allow and review are regenerated, approved and denied are kept. Move a member from review to approved to allow it; put any member in denied to block it.",
+    "interop":  2929152,
+    "approved":  [
+
+                 ],
+    "denied":  [
+
+               ],
+    "review":  [
+                   {
+                       "member":  "IpfcAssembly.GetMassPropertyByCompPath",
+                       "why":  "takes a file name or path"
+                   },
+                   {
+                       "member":  "IpfcAssembly.GetSkeleton",
+                       "why":  "returns a model or window (IpfcSolid)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.CurrentModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.CurrentWindow",
+                       "why":  "returns a model or window (IpfcWindow)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetActiveModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetByRelationId",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetEnvironmentVariable",
+                       "why":  "reads environment variables (may hold secrets)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetLocalizedMessageContents",
+                       "why":  "takes a file name or path"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetMessageContents",
+                       "why":  "takes a file name or path"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetModelFromDescr",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetModelFromFileName",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetModelWindow",
+                       "why":  "returns a model or window (IpfcWindow)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.GetWindow",
+                       "why":  "returns a model or window (IpfcWindow)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.ListFiles",
+                       "why":  "takes a file name or path"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.ListModels",
+                       "why":  "returns a model or window (CpfcModels)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.ListModelsByType",
+                       "why":  "returns a model or window (CpfcModels)"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.ListSubdirectories",
+                       "why":  "takes a file name or path"
+                   },
+                   {
+                       "member":  "IpfcBaseSession.ListWindows",
+                       "why":  "returns a model or window (CpfcWindows)"
+                   },
+                   {
+                       "member":  "IpfcCableParamsFileInstructions.Mdl",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcCableParamsImportInstructions.Harness",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcCompModelReplace.NewModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcComponentFeat.GetConstraintsWithCompPath",
+                       "why":  "takes a file name or path"
+                   },
+                   {
+                       "member":  "IpfcComponentPath.Leaf",
+                       "why":  "returns a model or window (IpfcSolid)"
+                   },
+                   {
+                       "member":  "IpfcComponentPath.Root",
+                       "why":  "returns a model or window (IpfcAssembly)"
+                   },
+                   {
+                       "member":  "IpfcDetailNoteItem.GetModelReference",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcGeneralViewCreateInstructions.ViewModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcGlobalEvaluator.Assem",
+                       "why":  "returns a model or window (IpfcAssembly)"
+                   },
+                   {
+                       "member":  "IpfcMFG.GetSolid",
+                       "why":  "returns a model or window (IpfcSolid)"
+                   },
+                   {
+                       "member":  "IpfcModel2D.GetCurrentSolid",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcModel2D.ListModels",
+                       "why":  "returns a model or window (CpfcModels)"
+                   },
+                   {
+                       "member":  "IpfcModels.Item",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcPrintMdlOption.Mdl",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcSelection.SelModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcSheetOwner.GetSheetFormat",
+                       "why":  "returns a model or window (IpfcDrawingFormat)"
+                   },
+                   {
+                       "member":  "IpfcShrinkwrapFacetedPartInstructions.OutputModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcShrinkwrapMergedSolidInstructions.OutputModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcShrinkwrapSurfaceSubsetInstructions.OutputModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcTable.GetCellReferenceModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcTable.GetCellTopModel",
+                       "why":  "returns a model or window (IpfcAssembly)"
+                   },
+                   {
+                       "member":  "IpfcTableRetrieveInstructions.ReferenceSolid",
+                       "why":  "returns a model or window (IpfcSolid)"
+                   },
+                   {
+                       "member":  "IpfcView2D.GetModel",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcWindow.Model",
+                       "why":  "returns a model or window (IpfcModel)"
+                   },
+                   {
+                       "member":  "IpfcWindows.Item",
+                       "why":  "returns a model or window (IpfcWindow)"
+                   },
+                   {
+                       "member":  "IpfcXToolkitDrawingCreateErrors.CreatedDrawing",
+                       "why":  "returns a model or window (IpfcDrawing)"
+                   }
+               ],
+    "allow":  {
+                  "IpfcActionTypes":  [
+                                          "Count",
+                                          "GetEnumerator",
+                                          "GetValues",
+                                          "Item"
+                                      ],
+                  "IpfcAngleDimensionSense":  [
+                                                  "AngleOptions"
+                                              ],
+                  "IpfcAngularDimOptions":  [
+                                                "IsFirst",
+                                                "ShouldFlip"
+                                            ],
+                  "IpfcAngularDimSense":  [
+                                              "Options"
+                                          ],
+                  "IpfcAnnotationTextStyle":  [
+                                                  "GetAngle",
+                                                  "GetColor",
+                                                  "GetFont",
+                                                  "GetHeight",
+                                                  "GetHorizontalJustification",
+                                                  "GetSlantAngle",
+                                                  "GetThickness",
+                                                  "GetVerticalJustification",
+                                                  "GetWidth",
+                                                  "IsHeightInModelUnits",
+                                                  "IsTextMirrored",
+                                                  "IsTextUnderlined"
+                                              ],
+                  "IpfcAppInfo":  [
+                                      "GetCompatibility"
+                                  ],
+                  "IpfcArc":  [
+                                  "Center",
+                                  "EndAngle",
+                                  "Radius",
+                                  "StartAngle",
+                                  "Vector1",
+                                  "Vector2"
+                              ],
+                  "IpfcArcDescriptor":  [
+                                            "Center",
+                                            "EndAngle",
+                                            "Radius",
+                                            "StartAngle",
+                                            "Vector1",
+                                            "Vector2"
+                                        ],
+                  "IpfcArgument":  [
+                                       "Label",
+                                       "Value"
+                                   ],
+                  "IpfcArguments":  [
+                                        "Count",
+                                        "GetEnumerator",
+                                        "GetValues",
+                                        "Item"
+                                    ],
+                  "IpfcArgValue":  [
+                                       "ASCIIStringValue",
+                                       "BoolValue",
+                                       "discr",
+                                       "DoubleValue",
+                                       "IntValue",
+                                       "SelectionValue",
+                                       "StringValue",
+                                       "TransformValue"
+                                   ],
+                  "IpfcArrow":  [
+                                    "End1",
+                                    "End2"
+                                ],
+                  "IpfcArrowDescriptor":  [
+                                              "End1",
+                                              "End2"
+                                          ],
+                  "IpfcAssembly":  [
+                                       "DynamicPositioning",
+                                       "GetActiveExplodedState",
+                                       "GetDefaultExplodedState",
+                                       "IsExploded"
+                                   ],
+                  "IpfcAttachment":  [
+                                         "GetType"
+                                     ],
+                  "IpfcAttachments":  [
+                                          "Count",
+                                          "GetEnumerator",
+                                          "GetValues",
+                                          "Item"
+                                      ],
+                  "IpfcAxis":  [
+                                   "GetFeature",
+                                   "IsVisible",
+                                   "Surf"
+                               ],
+                  "IpfcBaseDimension":  [
+                                            "DimType",
+                                            "DimValue",
+                                            "ExtendsInNegativeDirection",
+                                            "Symbol",
+                                            "Texts"
+                                        ],
+                  "IpfcBaseDimensions":  [
+                                             "Count",
+                                             "GetEnumerator",
+                                             "GetValues",
+                                             "Item"
+                                         ],
+                  "IpfcBaseParameter":  [
+                                            "IsDesignated",
+                                            "IsModified",
+                                            "IsRelationDriven",
+                                            "Value"
+                                        ],
+                  "IpfcBaseSession":  [
+                                          "ConnectionId",
+                                          "DimensionDisplayMode",
+                                          "GetActiveServer",
+                                          "GetAliasFromAliasedUrl",
+                                          "GetConfigOption",
+                                          "GetConfigOptionValues",
+                                          "GetCurrentDirectory",
+                                          "GetCurrentWS",
+                                          "GetModelNameFromAliasedUrl",
+                                          "GetProToolkitDll",
+                                          "GetRGBFromStdColor",
+                                          "GetServerByAlias",
+                                          "GetServerByUrl",
+                                          "GetServerLocation",
+                                          "GetUrlFromAliasedUrl",
+                                          "IsConfigurationSupported",
+                                          "IsGeometryRepSupported",
+                                          "ListServers"
+                                      ],
+                  "IpfcBSpline":  [
+                                      "Degree",
+                                      "Knots",
+                                      "Points"
+                                  ],
+                  "IpfcBSplineDescriptor":  [
+                                                "Degree",
+                                                "Knots",
+                                                "Points"
+                                            ],
+                  "IpfcBSplinePoint":  [
+                                           "Point",
+                                           "Weight"
+                                       ],
+                  "IpfcBSplinePoints":  [
+                                            "Count",
+                                            "GetEnumerator",
+                                            "GetValues",
+                                            "Item"
+                                        ],
+                  "IpfcCableParamsFileInstructions":  [
+                                                          "CableName"
+                                                      ],
+                  "IpfcCableParamsImportInstructions":  [
+                                                            "CableName"
+                                                        ],
+                  "IpfcCGMFILEExportInstructions":  [
+                                                        "ExportType",
+                                                        "WhichScale"
+                                                    ],
+                  "IpfcCheckinOptions":  [
+                                             "BaselineLifecycle",
+                                             "BaselineLocation",
+                                             "BaselineName",
+                                             "BaselineNumber",
+                                             "KeepCheckedout"
+                                         ],
+                  "IpfcCheckoutOptions":  [
+                                              "Dependency",
+                                              "Download",
+                                              "IncludeInstances",
+                                              "Readonly",
+                                              "SelectedIncludes",
+                                              "Version"
+                                          ],
+                  "IpfcChild":  [
+                                    "DBParent",
+                                    "OId"
+                                ],
+                  "IpfcCircle":  [
+                                     "Center",
+                                     "Radius",
+                                     "UnitNormal"
+                                 ],
+                  "IpfcCircleDescriptor":  [
+                                               "Center",
+                                               "Radius",
+                                               "UnitNormal"
+                                           ],
+                  "IpfcClearanceData":  [
+                                            "Distance",
+                                            "IsInterfering",
+                                            "NearestPoints"
+                                        ],
+                  "IpfcColorRGB":  [
+                                       "Blue",
+                                       "Green",
+                                       "Red"
+                                   ],
+                  "IpfcColumnCreateOption":  [
+                                                 "ColumnWidth",
+                                                 "Justification"
+                                             ],
+                  "IpfcColumnCreateOptions":  [
+                                                  "Count",
+                                                  "GetEnumerator",
+                                                  "GetValues",
+                                                  "Item"
+                                              ],
+                  "IpfcComponentConstraint":  [
+                                                  "AssemblyDatumSide",
+                                                  "AssemblyReference",
+                                                  "Attributes",
+                                                  "ComponentDatumSide",
+                                                  "ComponentReference",
+                                                  "Offset",
+                                                  "Type",
+                                                  "UserDefinedData"
+                                              ],
+                  "IpfcComponentConstraints":  [
+                                                   "Count",
+                                                   "GetEnumerator",
+                                                   "GetValues",
+                                                   "Item"
+                                               ],
+                  "IpfcComponentDimensionShowInstructions":  [
+                                                                 "Path"
+                                                             ],
+                  "IpfcComponentFeat":  [
+                                            "CompType",
+                                            "GetConstraints",
+                                            "IsBulkitem",
+                                            "IsFrozen",
+                                            "IsPackaged",
+                                            "IsPlaced",
+                                            "IsSubstitute",
+                                            "IsUnderconstrained",
+                                            "ModelDescr",
+                                            "Position"
+                                        ],
+                  "IpfcComponentFeats":  [
+                                             "Count",
+                                             "GetEnumerator",
+                                             "GetValues",
+                                             "Item"
+                                         ],
+                  "IpfcComponentPath":  [
+                                            "ComponentIds",
+                                            "GetIsVisible",
+                                            "GetTransform"
+                                        ],
+                  "IpfcComponentPaths":  [
+                                             "Count",
+                                             "GetEnumerator",
+                                             "GetValues",
+                                             "Item"
+                                         ],
+                  "IpfcCompositeCurve":  [
+                                             "ListElements"
+                                         ],
+                  "IpfcCompositeCurveDescriptor":  [
+                                                       "Elements"
+                                                   ],
+                  "IpfcCone":  [
+                                   "Alpha"
+                               ],
+                  "IpfcConeDescriptor":  [
+                                             "Alpha"
+                                         ],
+                  "IpfcConnectionId":  [
+                                           "ExternalRep"
+                                       ],
+                  "IpfcConnectorParamExportInstructions":  [
+                                                               "MembIdTab"
+                                                           ],
+                  "IpfcConnectorParamsImportInstructions":  [
+                                                                "MembIdTab"
+                                                            ],
+                  "IpfcConstraintAttributes":  [
+                                                   "Force",
+                                                   "Ignore"
+                                               ],
+                  "IpfcContour":  [
+                                      "EvalArea",
+                                      "EvalOutline",
+                                      "FindContainingContour",
+                                      "InternalTraversal",
+                                      "ListElements"
+                                  ],
+                  "IpfcContours":  [
+                                       "Count",
+                                       "GetEnumerator",
+                                       "GetValues",
+                                       "Item"
+                                   ],
+                  "IpfcCoonsCornerPoints":  [
+                                                "GetEnumerator",
+                                                "Item"
+                                            ],
+                  "IpfcCoonsPatch":  [
+                                         "CornerPoints",
+                                         "U0Profile",
+                                         "U1Profile",
+                                         "UVDerivatives",
+                                         "V0Profile",
+                                         "V1Profile"
+                                     ],
+                  "IpfcCoonsPatchDescriptor":  [
+                                                   "CornerPoints",
+                                                   "U0Profile",
+                                                   "U1Profile",
+                                                   "UVDerivatives",
+                                                   "V0Profile",
+                                                   "V1Profile"
+                                               ],
+                  "IpfcCoonsUVDerivatives":  [
+                                                 "GetEnumerator",
+                                                 "Item"
+                                             ],
+                  "IpfcCoordSysExportInstructions":  [
+                                                         "AngleControl",
+                                                         "CsysName",
+                                                         "FacetControlOptions",
+                                                         "MaxChordHeight",
+                                                         "Quality",
+                                                         "StepSize"
+                                                     ],
+                  "IpfcCoordSysFeat":  [
+                                           "DimensionConstraints",
+                                           "IsNormalToScreen",
+                                           "OffsetType",
+                                           "OnSurfaceType",
+                                           "OrientationConstraints",
+                                           "OrientByMethod",
+                                           "OriginConstraints"
+                                       ],
+                  "IpfcCoordSystem":  [
+                                          "CoordSys",
+                                          "GetFeature",
+                                          "IsVisible"
+                                      ],
+                  "IpfcCreateNewSimpRepInstructions":  [
+                                                           "NewSimpName"
+                                                       ],
+                  "IpfcCriticalDistanceData":  [
+                                                   "CriticalPoint1",
+                                                   "CriticalPoint2",
+                                                   "Distance",
+                                                   "SurfParam1",
+                                                   "SurfParam2"
+                                               ],
+                  "IpfcCurvatureData":  [
+                                            "MaxCurvature",
+                                            "MaxDir",
+                                            "MinCurvature",
+                                            "MinDir"
+                                        ],
+                  "IpfcCurveDescriptor":  [
+                                              "GetCurveType"
+                                          ],
+                  "IpfcCurveDescriptors":  [
+                                               "Count",
+                                               "GetEnumerator",
+                                               "GetValues",
+                                               "Item"
+                                           ],
+                  "IpfcCurves":  [
+                                     "Count",
+                                     "GetEnumerator",
+                                     "GetValues",
+                                     "Item"
+                                 ],
+                  "IpfcCurveXYZData":  [
+                                           "Derivative1",
+                                           "Derivative2",
+                                           "Param",
+                                           "Point"
+                                       ],
+                  "IpfcCustomCheckInstructions":  [
+                                                      "ActionButtonLabel",
+                                                      "CheckLabel",
+                                                      "CheckName",
+                                                      "Listener",
+                                                      "UpdateButtonLabel"
+                                                  ],
+                  "IpfcCustomCheckResults":  [
+                                                 "ResultsCount",
+                                                 "ResultsTable",
+                                                 "ResultsUrl"
+                                             ],
+                  "IpfcCylinder":  [
+                                       "Radius"
+                                   ],
+                  "IpfcCylinderDescriptor":  [
+                                                 "Radius"
+                                             ],
+                  "IpfcCylindricalSplineSurface":  [
+                                                       "SplineSurfaceData"
+                                                   ],
+                  "IpfcCylindricalSplineSurfaceDescriptor":  [
+                                                                 "SplineSurfaceData"
+                                                             ],
+                  "IpfcDatumAxisConstraint":  [
+                                                  "ConstraintRef",
+                                                  "ConstraintType"
+                                              ],
+                  "IpfcDatumAxisConstraints":  [
+                                                   "Count",
+                                                   "GetEnumerator",
+                                                   "GetValues",
+                                                   "Item"
+                                               ],
+                  "IpfcDatumAxisDimensionConstraint":  [
+                                                           "DimOffset",
+                                                           "DimRef"
+                                                       ],
+                  "IpfcDatumAxisDimensionConstraints":  [
+                                                            "Count",
+                                                            "GetEnumerator",
+                                                            "GetValues",
+                                                            "Item"
+                                                        ],
+                  "IpfcDatumAxisFeat":  [
+                                            "Constraints",
+                                            "DimConstraints"
+                                        ],
+                  "IpfcDatumCsysDimensionConstraint":  [
+                                                           "DimConstraintType",
+                                                           "DimRef",
+                                                           "DimValue"
+                                                       ],
+                  "IpfcDatumCsysDimensionConstraints":  [
+                                                            "Count",
+                                                            "GetEnumerator",
+                                                            "GetValues",
+                                                            "Item"
+                                                        ],
+                  "IpfcDatumCsysOrientMoveConstraint":  [
+                                                            "OrientMoveConstraintType",
+                                                            "OrientMoveValue"
+                                                        ],
+                  "IpfcDatumCsysOrientMoveConstraints":  [
+                                                             "Count",
+                                                             "GetEnumerator",
+                                                             "GetValues",
+                                                             "Item"
+                                                         ],
+                  "IpfcDatumCsysOriginConstraint":  [
+                                                        "OriginRef"
+                                                    ],
+                  "IpfcDatumCsysOriginConstraints":  [
+                                                         "Count",
+                                                         "GetEnumerator",
+                                                         "GetValues",
+                                                         "Item"
+                                                     ],
+                  "IpfcDatumPlaneAngleConstraint":  [
+                                                        "AngleRef",
+                                                        "AngleValue"
+                                                    ],
+                  "IpfcDatumPlaneConstraint":  [
+                                                   "ConstraintType"
+                                               ],
+                  "IpfcDatumPlaneConstraints":  [
+                                                    "Count",
+                                                    "GetEnumerator",
+                                                    "GetValues",
+                                                    "Item"
+                                                ],
+                  "IpfcDatumPlaneFeat":  [
+                                             "Constraints",
+                                             "Flip"
+                                         ],
+                  "IpfcDatumPlaneNormalConstraint":  [
+                                                         "NormalRef"
+                                                     ],
+                  "IpfcDatumPlaneOffsetConstraint":  [
+                                                         "OffsetRef",
+                                                         "OffsetValue"
+                                                     ],
+                  "IpfcDatumPlaneOffsetCoordSysConstraint":  [
+                                                                 "CsysAxis"
+                                                             ],
+                  "IpfcDatumPlaneParallelConstraint":  [
+                                                           "ParallelRef"
+                                                       ],
+                  "IpfcDatumPlaneSectionConstraint":  [
+                                                          "SectionIndex",
+                                                          "SectionRef"
+                                                      ],
+                  "IpfcDatumPlaneTangentConstraint":  [
+                                                          "TangentRef"
+                                                      ],
+                  "IpfcDatumPlaneThroughConstraint":  [
+                                                          "ThroughRef"
+                                                      ],
+                  "IpfcDatumPointConstraint":  [
+                                                   "ConstraintRef",
+                                                   "ConstraintType",
+                                                   "Value"
+                                               ],
+                  "IpfcDatumPointDimensionConstraints":  [
+                                                             "Count",
+                                                             "GetEnumerator",
+                                                             "GetValues",
+                                                             "Item"
+                                                         ],
+                  "IpfcDatumPointFeat":  [
+                                             "FeatName",
+                                             "GetPoints"
+                                         ],
+                  "IpfcDatumPointPlacementConstraints":  [
+                                                             "Count",
+                                                             "GetEnumerator",
+                                                             "GetValues",
+                                                             "Item"
+                                                         ],
+                  "IpfcDeleteOperation":  [
+                                              "AllowChildGroupMembers",
+                                              "AllowGroupMembers",
+                                              "Clip",
+                                              "KeepEmbeddedDatums"
+                                          ],
+                  "IpfcDependencies":  [
+                                           "Count",
+                                           "GetEnumerator",
+                                           "GetValues",
+                                           "Item"
+                                       ],
+                  "IpfcDependency":  [
+                                         "DepModel",
+                                         "IsUDFGroup"
+                                     ],
+                  "IpfcDescriptorContainer":  [
+                                                  "Descr"
+                                              ],
+                  "IpfcDescriptorContainer2":  [
+                                                   "Descr1",
+                                                   "Descr2"
+                                               ],
+                  "IpfcDetailAttachment":  [
+                                               "GetLeaderAttachments",
+                                               "GetNoteAttachment"
+                                           ],
+                  "IpfcDetailCreateInstructions":  [
+                                                       "GetType",
+                                                       "Id"
+                                                   ],
+                  "IpfcDetailEntityInstructions":  [
+                                                       "Color",
+                                                       "FontName",
+                                                       "Geometry",
+                                                       "IsConstruction",
+                                                       "View",
+                                                       "Width"
+                                                   ],
+                  "IpfcDetailEntityItem":  [
+                                               "GetInstructions",
+                                               "SymbolDef"
+                                           ],
+                  "IpfcDetailGroupInstructions":  [
+                                                      "Elements",
+                                                      "IsDisplayed",
+                                                      "Name"
+                                                  ],
+                  "IpfcDetailGroupItem":  [
+                                              "GetInstructions"
+                                          ],
+                  "IpfcDetailItem":  [
+                                         "GetDetailType"
+                                     ],
+                  "IpfcDetailItemOwner":  [
+                                              "GetDetailItem",
+                                              "ListDetailItems"
+                                          ],
+                  "IpfcDetailItems":  [
+                                          "Count",
+                                          "GetEnumerator",
+                                          "GetValues",
+                                          "Item"
+                                      ],
+                  "IpfcDetailLeaderAttachment":  [
+                                                     "GetLeaderAttachment",
+                                                     "GetType"
+                                                 ],
+                  "IpfcDetailLeaderAttachments":  [
+                                                      "Count",
+                                                      "GetEnumerator",
+                                                      "GetValues",
+                                                      "Item"
+                                                  ],
+                  "IpfcDetailLeaders":  [
+                                            "ElbowLength",
+                                            "ItemAttachment",
+                                            "Leaders"
+                                        ],
+                  "IpfcDetailNoteInstructions":  [
+                                                     "Color",
+                                                     "Horizontal",
+                                                     "IsDisplayed",
+                                                     "IsMirrored",
+                                                     "IsReadonly",
+                                                     "Leader",
+                                                     "TextAngle",
+                                                     "TextLines",
+                                                     "Vertical"
+                                                 ],
+                  "IpfcDetailNoteItem":  [
+                                             "GetAttachment",
+                                             "GetElbowLength",
+                                             "GetInstructions",
+                                             "GetLineEnvelope",
+                                             "GetNoteTextStyle",
+                                             "GetOwner",
+                                             "GetTextLines",
+                                             "GetURL",
+                                             "IsReadonly",
+                                             "SymbolDef"
+                                         ],
+                  "IpfcDetailNoteItems":  [
+                                              "Count",
+                                              "GetEnumerator",
+                                              "GetValues",
+                                              "Item"
+                                          ],
+                  "IpfcDetailOLEObject":  [
+                                              "ApplicationType",
+                                              "Outline",
+                                              "Path",
+                                              "Sheet"
+                                          ],
+                  "IpfcDetailSymbolDefInstructions":  [
+                                                          "Attachments",
+                                                          "FullPath",
+                                                          "HasElbow",
+                                                          "Height",
+                                                          "IsTextAngleFixed",
+                                                          "Name",
+                                                          "Reference",
+                                                          "ScaledHeight",
+                                                          "SymbolHeight"
+                                                      ],
+                  "IpfcDetailSymbolDefItem":  [
+                                                  "GetDetailItem",
+                                                  "GetInstructions",
+                                                  "IsSubgroupLevelExclusive",
+                                                  "ListDetailItems",
+                                                  "ListSubgroups"
+                                              ],
+                  "IpfcDetailSymbolDefItems":  [
+                                                   "Count",
+                                                   "GetEnumerator",
+                                                   "GetValues",
+                                                   "Item"
+                                               ],
+                  "IpfcDetailSymbolGroup":  [
+                                                "GetInstructions",
+                                                "ListChildren",
+                                                "ParentDefinition",
+                                                "ParentGroup"
+                                            ],
+                  "IpfcDetailSymbolGroupInstructions":  [
+                                                            "Items",
+                                                            "Name"
+                                                        ],
+                  "IpfcDetailSymbolGroups":  [
+                                                 "Count",
+                                                 "GetEnumerator",
+                                                 "GetValues",
+                                                 "Item"
+                                             ],
+                  "IpfcDetailSymbolInstInstructions":  [
+                                                           "Angle",
+                                                           "AttachOnDefType",
+                                                           "Color",
+                                                           "CurrentTransform",
+                                                           "DefAttachment",
+                                                           "Height",
+                                                           "InstAttachment",
+                                                           "IsDisplayed",
+                                                           "ScaledHeight",
+                                                           "SymbolDef",
+                                                           "TextValues"
+                                                       ],
+                  "IpfcDetailSymbolInstItem":  [
+                                                   "GetInstructions",
+                                                   "ListGroups"
+                                               ],
+                  "IpfcDetailSymbolInstItems":  [
+                                                    "Count",
+                                                    "GetEnumerator",
+                                                    "GetValues",
+                                                    "Item"
+                                                ],
+                  "IpfcDetailText":  [
+                                         "FontName",
+                                         "GetTextStyle",
+                                         "IsUnderlined",
+                                         "Text",
+                                         "TextHeight",
+                                         "TextSlantAngle",
+                                         "TextThickness",
+                                         "TextWidthFactor"
+                                     ],
+                  "IpfcDetailTextLine":  [
+                                             "Texts"
+                                         ],
+                  "IpfcDetailTextLines":  [
+                                              "Count",
+                                              "GetEnumerator",
+                                              "GetValues",
+                                              "Item"
+                                          ],
+                  "IpfcDetailTexts":  [
+                                          "Count",
+                                          "GetEnumerator",
+                                          "GetValues",
+                                          "Item"
+                                      ],
+                  "IpfcDetailVariantText":  [
+                                                "Prompt",
+                                                "Value"
+                                            ],
+                  "IpfcDetailVariantTexts":  [
+                                                 "Count",
+                                                 "GetEnumerator",
+                                                 "GetValues",
+                                                 "Item"
+                                             ],
+                  "IpfcDimension":  [
+                                        "IsReference",
+                                        "Tolerance"
+                                    ],
+                  "IpfcDimension2D":  [
+                                          "GetAttachmentPoints",
+                                          "GetBaselineDimension",
+                                          "GetDimensionSenses",
+                                          "GetIsReference",
+                                          "GetOrientationHint",
+                                          "GetTolerance",
+                                          "GetView",
+                                          "IsAssociative",
+                                          "IsDisplayed",
+                                          "IsToleranceDisplayed",
+                                          "Location"
+                                      ],
+                  "IpfcDimension2Ds":  [
+                                           "Count",
+                                           "GetEnumerator",
+                                           "GetValues",
+                                           "Item"
+                                       ],
+                  "IpfcDimensionAngleOptions":  [
+                                                    "IsFirst",
+                                                    "ShouldFlip"
+                                                ],
+                  "IpfcDimensionAttachment":  [
+                                                  "GetEnumerator",
+                                                  "Item"
+                                              ],
+                  "IpfcDimensionAttachments":  [
+                                                   "Count",
+                                                   "GetEnumerator",
+                                                   "GetValues",
+                                                   "Item"
+                                               ],
+                  "IpfcDimensions":  [
+                                         "Count",
+                                         "GetEnumerator",
+                                         "GetValues",
+                                         "Item"
+                                     ],
+                  "IpfcDimensionSense":  [
+                                             "GetType"
+                                         ],
+                  "IpfcDimensionSenses":  [
+                                              "Count",
+                                              "GetEnumerator",
+                                              "GetValues",
+                                              "Item"
+                                          ],
+                  "IpfcDimSense":  [
+                                       "GetType"
+                                   ],
+                  "IpfcDimSenses":  [
+                                        "Count",
+                                        "GetEnumerator",
+                                        "GetValues",
+                                        "Item"
+                                    ],
+                  "IpfcDimTolerance":  [
+                                           "Type"
+                                       ],
+                  "IpfcDimTolISODIN":  [
+                                           "TableColumn",
+                                           "TableName",
+                                           "TolTableType"
+                                       ],
+                  "IpfcDimTolLimits":  [
+                                           "LowerLimit",
+                                           "UpperLimit"
+                                       ],
+                  "IpfcDimTolPlusMinus":  [
+                                              "Minus",
+                                              "Plus"
+                                          ],
+                  "IpfcDimTolSymmetric":  [
+                                              "Value"
+                                          ],
+                  "IpfcDimTolSymSuperscript":  [
+                                                   "Value"
+                                               ],
+                  "IpfcDisplay":  [
+                                      "CurrentFont",
+                                      "CurrentGraphicsColor",
+                                      "CurrentGraphicsMode",
+                                      "DefaultFont",
+                                      "GetFontById",
+                                      "GetFontByName",
+                                      "RotationAngle",
+                                      "SlantAngle",
+                                      "TextHeight",
+                                      "WidthFactor"
+                                  ],
+                  "IpfcDisplayStatuses":  [
+                                              "Count",
+                                              "GetEnumerator",
+                                              "GetValues",
+                                              "Item"
+                                          ],
+                  "IpfcDll":  [
+                                  "Id",
+                                  "IsActive"
+                              ],
+                  "IpfcDrawing":  [
+                                      "GetBaselineDimension",
+                                      "GetDimensionAttachPoints",
+                                      "GetDimensionLocation",
+                                      "GetDimensionOrientHint",
+                                      "GetDimensionSenses",
+                                      "GetDimensionView",
+                                      "IsDimensionAssociative"
+                                  ],
+                  "IpfcDrawingCreateError":  [
+                                                 "ObjectName",
+                                                 "SheetNumber",
+                                                 "Type",
+                                                 "View",
+                                                 "ViewName"
+                                             ],
+                  "IpfcDrawingCreateErrors":  [
+                                                  "Count",
+                                                  "GetEnumerator",
+                                                  "GetValues",
+                                                  "Item"
+                                              ],
+                  "IpfcDrawingCreateOptions":  [
+                                                   "Count",
+                                                   "GetEnumerator",
+                                                   "GetValues",
+                                                   "Item"
+                                               ],
+                  "IpfcDrawingDimCreateInstructions":  [
+                                                           "Attachments",
+                                                           "Display",
+                                                           "IsRefDimension",
+                                                           "OrientationHint",
+                                                           "Senses",
+                                                           "TextLocation"
+                                                       ],
+                  "IpfcDrawingDimensionShowInstructions":  [
+                                                               "View"
+                                                           ],
+                  "IpfcDXFExportInstructions":  [
+                                                    "OptionValue"
+                                                ],
+                  "IpfcEdge":  [
+                                   "Edge1",
+                                   "Edge2",
+                                   "EvalUV",
+                                   "GetDirection",
+                                   "Surface1",
+                                   "Surface2"
+                               ],
+                  "IpfcEdgeEvalData":  [
+                                           "Derivative1A",
+                                           "Derivative1B",
+                                           "Derivative2A",
+                                           "Derivative2B",
+                                           "Parameter",
+                                           "PointA",
+                                           "PointB"
+                                       ],
+                  "IpfcEdges":  [
+                                    "Count",
+                                    "GetEnumerator",
+                                    "GetValues",
+                                    "Item"
+                                ],
+                  "IpfcEllipse":  [
+                                      "Center",
+                                      "EndAngle",
+                                      "MajorLength",
+                                      "MinorLength",
+                                      "StartAngle",
+                                      "UnitMajorAxis",
+                                      "UnitNormal"
+                                  ],
+                  "IpfcEllipseDescriptor":  [
+                                                "Center",
+                                                "EndAngle",
+                                                "MajorLength",
+                                                "MinorLength",
+                                                "StartAngle",
+                                                "UnitMajorAxis",
+                                                "UnitNormal"
+                                            ],
+                  "IpfcEnvelope2D":  [
+                                         "GetEnumerator",
+                                         "Item"
+                                     ],
+                  "IpfcExport2DOption":  [
+                                             "ExportSheetOption",
+                                             "ModelSpaceSheet",
+                                             "Sheets"
+                                         ],
+                  "IpfcExport3DInstructions":  [
+                                                   "Configuration",
+                                                   "Geometry",
+                                                   "IncludedEntities",
+                                                   "LayerOptions",
+                                                   "ReferenceSystem",
+                                                   "TriangulationOptions"
+                                               ],
+                  "IpfcExportInstructions":  [
+                                                 "GetFileType"
+                                             ],
+                  "IpfcExternalData":  [
+                                           "discr",
+                                           "DoubleValue",
+                                           "IntegerValue",
+                                           "StringValue"
+                                       ],
+                  "IpfcExternalDataAccess":  [
+                                                 "IsValid",
+                                                 "ListClasses"
+                                             ],
+                  "IpfcExternalDataClass":  [
+                                                "IsValid",
+                                                "ListSlots",
+                                                "Name",
+                                                "Parent"
+                                            ],
+                  "IpfcExternalDataClasses":  [
+                                                  "Count",
+                                                  "GetEnumerator",
+                                                  "GetValues",
+                                                  "Item"
+                                              ],
+                  "IpfcExternalDataSlot":  [
+                                               "Class",
+                                               "Id",
+                                               "IsValid",
+                                               "Name",
+                                               "Value"
+                                           ],
+                  "IpfcExternalDataSlots":  [
+                                                "Count",
+                                                "GetEnumerator",
+                                                "GetValues",
+                                                "Item"
+                                            ],
+                  "IpfcFacetControlFlags":  [
+                                                "Count",
+                                                "GetEnumerator",
+                                                "GetValues",
+                                                "Item"
+                                            ],
+                  "IpfcFamColIParNote":  [
+                                             "RefParam"
+                                         ],
+                  "IpfcFamColModelItem":  [
+                                              "RefItem"
+                                          ],
+                  "IpfcFamColParam":  [
+                                          "RefParam"
+                                      ],
+                  "IpfcFamColSystemParam":  [
+                                                "RefParam"
+                                            ],
+                  "IpfcFamilyMember":  [
+                                           "GetCell",
+                                           "GetCellIsDefault",
+                                           "GetColumn",
+                                           "GetImmediateGenericInfo",
+                                           "GetRow",
+                                           "GetTopGenericInfo",
+                                           "ListColumns",
+                                           "ListRows",
+                                           "Parent"
+                                       ],
+                  "IpfcFamilyTableColumn":  [
+                                                "Symbol",
+                                                "Type"
+                                            ],
+                  "IpfcFamilyTableColumns":  [
+                                                 "Count",
+                                                 "GetEnumerator",
+                                                 "GetValues",
+                                                 "Item"
+                                             ],
+                  "IpfcFamilyTableRow":  [
+                                             "InstanceName",
+                                             "IsExtLocked",
+                                             "IsLocked",
+                                             "IsVerified"
+                                         ],
+                  "IpfcFamilyTableRows":  [
+                                              "Count",
+                                              "GetEnumerator",
+                                              "GetValues",
+                                              "Item"
+                                          ],
+                  "IpfcFeatIdExportInstructions":  [
+                                                       "FeatId"
+                                                   ],
+                  "IpfcFeature":  [
+                                      "FeatSubType",
+                                      "FeatType",
+                                      "FeatTypeName",
+                                      "GetPatternByType",
+                                      "Group",
+                                      "GroupDirectHeader",
+                                      "GroupPattern",
+                                      "GroupPatternStatus",
+                                      "GroupStatus",
+                                      "IsEmbedded",
+                                      "IsGroupMember",
+                                      "IsReadonly",
+                                      "IsVisible",
+                                      "ListChildren",
+                                      "ListParents",
+                                      "ListSubItems",
+                                      "Number",
+                                      "Pattern",
+                                      "PatternStatus",
+                                      "Status",
+                                      "VersionStamp"
+                                  ],
+                  "IpfcFeatureCreateInstructions":  [
+                                                        "GetType"
+                                                    ],
+                  "IpfcFeatureGroup":  [
+                                           "GetUDFDimensionName",
+                                           "GroupLeader",
+                                           "GroupName",
+                                           "IsTableDriven",
+                                           "ListMembers",
+                                           "ListUDFDimensions",
+                                           "Pattern",
+                                           "UDFInstanceName",
+                                           "UDFName"
+                                       ],
+                  "IpfcFeatureGroups":  [
+                                            "Count",
+                                            "GetEnumerator",
+                                            "GetValues",
+                                            "Item"
+                                        ],
+                  "IpfcFeatureOperation":  [
+                                               "OpFeature"
+                                           ],
+                  "IpfcFeatureOperations":  [
+                                                "Count",
+                                                "GetEnumerator",
+                                                "GetValues",
+                                                "Item"
+                                            ],
+                  "IpfcFeaturePattern":  [
+                                             "ListMembers",
+                                             "PatternLeader"
+                                         ],
+                  "IpfcFeatures":  [
+                                       "Count",
+                                       "GetEnumerator",
+                                       "GetValues",
+                                       "Item"
+                                   ],
+                  "IpfcFileOpenOptions":  [
+                                              "FilterString",
+                                              "PreselectedItem"
+                                          ],
+                  "IpfcFileOpenRegisterOptions":  [
+                                                      "FileDescription",
+                                                      "FileType"
+                                                  ],
+                  "IpfcFileOpenShortcut":  [
+                                               "ShortcutName",
+                                               "ShortcutPath"
+                                           ],
+                  "IpfcFileOpenShortcuts":  [
+                                                "Count",
+                                                "GetEnumerator",
+                                                "GetValues",
+                                                "Item"
+                                            ],
+                  "IpfcFileSaveOptions":  [
+                                              "FilterString",
+                                              "PreselectedItem"
+                                          ],
+                  "IpfcFileSaveRegisterOptions":  [
+                                                      "FileDescription",
+                                                      "FileType"
+                                                  ],
+                  "IpfcFileUIOptions":  [
+                                            "DefaultPath",
+                                            "DialogLabel",
+                                            "Shortcuts"
+                                        ],
+                  "IpfcFilletSurface":  [
+                                            "CenterProfile",
+                                            "TangentProfile",
+                                            "U0Profile"
+                                        ],
+                  "IpfcFilletSurfaceDescriptor":  [
+                                                      "CenterProfile",
+                                                      "TangentProfile",
+                                                      "U0Profile"
+                                                  ],
+                  "IpfcFolderAssignment":  [
+                                               "Folder",
+                                               "ModelName"
+                                           ],
+                  "IpfcFolderAssignments":  [
+                                                "Count",
+                                                "GetEnumerator",
+                                                "GetValues",
+                                                "Item"
+                                            ],
+                  "IpfcFont":  [
+                                   "Id",
+                                   "Name"
+                               ],
+                  "IpfcForeignSurface":  [
+                                             "ForeignID"
+                                         ],
+                  "IpfcForeignSurfaceDescriptor":  [
+                                                       "ForeignID"
+                                                   ],
+                  "IpfcFreeAttachment":  [
+                                             "AttachmentPoint",
+                                             "View"
+                                         ],
+                  "IpfcFunctionReturn":  [
+                                             "FunctionReturn",
+                                             "OutputArguments"
+                                         ],
+                  "IpfcGeneralDatumPoint":  [
+                                                "DimConstraints",
+                                                "Name",
+                                                "PlaceConstraints"
+                                            ],
+                  "IpfcGeneralDatumPoints":  [
+                                                 "Count",
+                                                 "GetEnumerator",
+                                                 "GetValues",
+                                                 "Item"
+                                             ],
+                  "IpfcGeneralViewCreateInstructions":  [
+                                                            "Exploded",
+                                                            "Location",
+                                                            "Orientation",
+                                                            "Scale",
+                                                            "SheetNumber",
+                                                            "ViewScale"
+                                                        ],
+                  "IpfcGeomCurve":  [
+                                        "Eval3DData",
+                                        "EvalFromLength",
+                                        "EvalLength",
+                                        "EvalLengthBetween",
+                                        "EvalParameter",
+                                        "GetCurveDescriptor",
+                                        "GetFeature",
+                                        "GetNURBSRepresentation",
+                                        "IsVisible"
+                                    ],
+                  "IpfcGeometryFlags":  [
+                                            "AsQuilts",
+                                            "AsSolids",
+                                            "AsSurfaces",
+                                            "AsWireframe"
+                                        ],
+                  "IpfcGeomExportFlags":  [
+                                              "Bezier",
+                                              "ExtendSRF"
+                                          ],
+                  "IpfcGeomExportInstructions":  [
+                                                     "Flags"
+                                                 ],
+                  "IpfcGlobalEvaluator":  [
+                                              "ComputeGlobalInterference"
+                                          ],
+                  "IpfcGlobalInterference":  [
+                                                 "SelParts",
+                                                 "Volume"
+                                             ],
+                  "IpfcGlobalInterferences":  [
+                                                  "Count",
+                                                  "GetEnumerator",
+                                                  "GetValues",
+                                                  "Item"
+                                              ],
+                  "IpfcGroupPattern":  [
+                                           "GroupPatternLeader",
+                                           "ListFeatMembers",
+                                           "ListGroupMembers"
+                                       ],
+                  "IpfcImport2DInstructions":  [
+                                                   "FitToLeftCorner",
+                                                   "Import2DViews",
+                                                   "ScaleToFit"
+                                               ],
+                  "IpfcImportedLayer":  [
+                                            "CurveCount",
+                                            "Name",
+                                            "SurfaceCount",
+                                            "TrimmedSurfaceCount"
+                                        ],
+                  "IpfcImportFeatAttr":  [
+                                             "JoinSurfs",
+                                             "MakeSolid",
+                                             "Operation"
+                                         ],
+                  "IpfcImportInstructions":  [
+                                                 "GetFileType"
+                                             ],
+                  "IpfcInclusionFlags":  [
+                                             "IncludeBlanked",
+                                             "IncludeDatums",
+                                             "IncludeFaceted"
+                                         ],
+                  "IpfcInertia":  [
+                                      "GetEnumerator",
+                                      "Item"
+                                  ],
+                  "IpfcIntegerOId":  [
+                                         "Id"
+                                     ],
+                  "IpfcInterferenceVolume":  [
+                                                 "Boundaries",
+                                                 "ComputeVolume"
+                                             ],
+                  "IpfcIntfDataSource":  [
+                                             "FileName",
+                                             "GetType"
+                                         ],
+                  "IpfcJLinkApplication":  [
+                                               "IsActive"
+                                           ],
+                  "IpfcLayer":  [
+                                    "ListItems",
+                                    "Status"
+                                ],
+                  "IpfcLayerExportOptions":  [
+                                                 "LayerSetupFile",
+                                                 "UseAutoId"
+                                             ],
+                  "IpfcLayers":  [
+                                     "Count",
+                                     "GetEnumerator",
+                                     "GetValues",
+                                     "Item"
+                                 ],
+                  "IpfcLeaderAttachments":  [
+                                                "Count",
+                                                "GetEnumerator",
+                                                "GetValues",
+                                                "Item"
+                                            ],
+                  "IpfcLengthUnits":  [
+                                          "GetType"
+                                      ],
+                  "IpfcLinAOCTangentDimensionSense":  [
+                                                          "TangentType"
+                                                      ],
+                  "IpfcLine":  [
+                                   "End1",
+                                   "End2"
+                               ],
+                  "IpfcLineAOCTangentDimSense":  [
+                                                     "TangentType"
+                                                 ],
+                  "IpfcLineDescriptor":  [
+                                             "End1",
+                                             "End2"
+                                         ],
+                  "IpfcMassProperty":  [
+                                           "CenterGravityInertiaTensor",
+                                           "CoordSysInertia",
+                                           "CoordSysInertiaTensor",
+                                           "Density",
+                                           "GravityCenter",
+                                           "Mass",
+                                           "PrincipalAxes",
+                                           "PrincipalMoments",
+                                           "SurfaceArea",
+                                           "Volume"
+                                       ],
+                  "IpfcMaterial":  [
+                                       "BendTable",
+                                       "Condition",
+                                       "CrossHatchFile",
+                                       "Description",
+                                       "Emissivity",
+                                       "FailureCriterion",
+                                       "FatigueMaterialFinish",
+                                       "FatigueMaterialType",
+                                       "FatigueType",
+                                       "FluidMaterialType",
+                                       "GetPropertyValue",
+                                       "Hardness",
+                                       "HardnessType",
+                                       "Id",
+                                       "InitBendYFactor",
+                                       "MassDensity",
+                                       "MaterialModel",
+                                       "ModelDefByTests",
+                                       "Name",
+                                       "PermittedFailureCriteria",
+                                       "PermittedFatigueMaterialFinishes",
+                                       "PermittedFatigueMaterialTypes",
+                                       "PermittedFatigueTypes",
+                                       "PermittedMaterialModels",
+                                       "PermittedSubTypes",
+                                       "PoissonRatio",
+                                       "ShearModulus",
+                                       "SpecificHeat",
+                                       "StressLimCompress",
+                                       "StressLimShear",
+                                       "StressLimTension",
+                                       "StructDampCoef",
+                                       "StructuralMaterialType",
+                                       "SubType",
+                                       "ThermalMaterialType",
+                                       "ThermConductivity",
+                                       "ThermExpCoef",
+                                       "ThermExpRefTemp",
+                                       "YoungModulus"
+                                   ],
+                  "IpfcMaterialProperty":  [
+                                               "Units",
+                                               "Value"
+                                           ],
+                  "IpfcMaterials":  [
+                                        "Count",
+                                        "GetEnumerator",
+                                        "GetValues",
+                                        "Item"
+                                    ],
+                  "IpfcMatrix3D":  [
+                                       "GetEnumerator",
+                                       "Item"
+                                   ],
+                  "IpfcMedusaExportInstructions":  [
+                                                       "OptionValue"
+                                                   ],
+                  "IpfcMessageButtons":  [
+                                             "Count",
+                                             "GetEnumerator",
+                                             "GetValues",
+                                             "Item"
+                                         ],
+                  "IpfcMessageDialogOptions":  [
+                                                   "Buttons",
+                                                   "DefaultButton",
+                                                   "DialogLabel",
+                                                   "MessageDialogType"
+                                               ],
+                  "IpfcModel":  [
+                                    "Branch",
+                                    "CommonName",
+                                    "Descr",
+                                    "FileName",
+                                    "FullName",
+                                    "GenericName",
+                                    "InstanceName",
+                                    "IsCommonNameModifiable",
+                                    "IsIntf3DCsysIgnored",
+                                    "IsModified",
+                                    "IsNativeModel",
+                                    "ListDeclaredModels",
+                                    "ListDependencies",
+                                    "Origin",
+                                    "PostRegenerationRelations",
+                                    "RelationId",
+                                    "ReleaseLevel",
+                                    "Revision",
+                                    "Type",
+                                    "Version",
+                                    "VersionStamp"
+                                ],
+                  "IpfcModel2D":  [
+                                      "GetViewByName",
+                                      "List2DViews",
+                                      "ListSimplifiedReps",
+                                      "TextHeight"
+                                  ],
+                  "IpfcModelCheckInstructions":  [
+                                                     "ConfigDir",
+                                                     "Mode",
+                                                     "OutputDir",
+                                                     "ShowInBrowser"
+                                                 ],
+                  "IpfcModelCheckResults":  [
+                                                "NumberOfErrors",
+                                                "NumberOfWarnings",
+                                                "WasModelSaved"
+                                            ],
+                  "IpfcModelDescriptor":  [
+                                              "Device",
+                                              "FileVersion",
+                                              "GenericName",
+                                              "GetExtension",
+                                              "GetFileName",
+                                              "GetFullName",
+                                              "Host",
+                                              "InstanceName",
+                                              "Path",
+                                              "Type"
+                                          ],
+                  "IpfcModelDescriptors":  [
+                                               "Count",
+                                               "GetEnumerator",
+                                               "GetValues",
+                                               "Item"
+                                           ],
+                  "IpfcModelItem":  [
+                                        "GetName",
+                                        "Id",
+                                        "Type"
+                                    ],
+                  "IpfcModelItemOId":  [
+                                           "Type"
+                                       ],
+                  "IpfcModelItemOwner":  [
+                                             "GetItemById",
+                                             "GetItemByName",
+                                             "ListItems"
+                                         ],
+                  "IpfcModelItems":  [
+                                         "Count",
+                                         "GetEnumerator",
+                                         "GetValues",
+                                         "Item"
+                                     ],
+                  "IpfcModelItemTypes":  [
+                                             "Count",
+                                             "GetEnumerator",
+                                             "GetValues",
+                                             "Item"
+                                         ],
+                  "IpfcModelOId":  [
+                                       "Type"
+                                   ],
+                  "IpfcModels":  [
+                                     "Count",
+                                     "GetEnumerator",
+                                     "GetValues"
+                                 ],
+                  "IpfcModelUnits":  [
+                                         "GetUnitType",
+                                         "UnitName"
+                                     ],
+                  "IpfcMouseStatus":  [
+                                          "Position",
+                                          "SelectedButton"
+                                      ],
+                  "IpfcNamedModelItem":  [
+                                             "Name"
+                                         ],
+                  "IpfcNote":  [
+                                   "GetOwner",
+                                   "GetText",
+                                   "Lines",
+                                   "URL"
+                               ],
+                  "IpfcNURBSSurface":  [
+                                           "Points",
+                                           "UDegree",
+                                           "UKnots",
+                                           "VDegree",
+                                           "VKnots"
+                                       ],
+                  "IpfcNURBSSurfaceDescriptor":  [
+                                                     "Points",
+                                                     "UDegree",
+                                                     "UKnots",
+                                                     "VDegree",
+                                                     "VKnots"
+                                                 ],
+                  "IpfcOffsetAttachment":  [
+                                               "AttachedGeometry",
+                                               "AttachmentPoint"
+                                           ],
+                  "IpfcOutline2D":  [
+                                        "GetEnumerator",
+                                        "Item"
+                                    ],
+                  "IpfcOutline3D":  [
+                                        "GetEnumerator",
+                                        "Item"
+                                    ],
+                  "IpfcParameter":  [
+                                        "Description",
+                                        "GetDriverType",
+                                        "GetRestriction",
+                                        "GetScaledValue",
+                                        "Units"
+                                    ],
+                  "IpfcParameterEnumeration":  [
+                                                   "PermittedValues"
+                                               ],
+                  "IpfcParameterLimit":  [
+                                             "Type",
+                                             "Value"
+                                         ],
+                  "IpfcParameterOwner":  [
+                                             "GetParam",
+                                             "ListParams"
+                                         ],
+                  "IpfcParameterRange":  [
+                                             "Maximum",
+                                             "Minimum"
+                                         ],
+                  "IpfcParameterRestriction":  [
+                                                   "Type"
+                                               ],
+                  "IpfcParameters":  [
+                                         "Count",
+                                         "GetEnumerator",
+                                         "GetValues",
+                                         "Item"
+                                     ],
+                  "IpfcParameterSelectionContexts":  [
+                                                         "Count",
+                                                         "GetEnumerator",
+                                                         "GetValues",
+                                                         "Item"
+                                                     ],
+                  "IpfcParameterSelectionOptions":  [
+                                                        "AllowContextSelection",
+                                                        "AllowMultipleSelections",
+                                                        "Contexts",
+                                                        "SelectButtonLabel"
+                                                    ],
+                  "IpfcParametricAttachment":  [
+                                                   "AttachedGeometry"
+                                               ],
+                  "IpfcParamValue":  [
+                                         "BoolValue",
+                                         "discr",
+                                         "DoubleValue",
+                                         "IntValue",
+                                         "NoteId",
+                                         "StringValue"
+                                     ],
+                  "IpfcParamValues":  [
+                                          "Count",
+                                          "GetEnumerator",
+                                          "GetValues",
+                                          "Item"
+                                      ],
+                  "IpfcParent":  [
+                                     "GetChild"
+                                 ],
+                  "IpfcPart":  [
+                                   "CurrentMaterial",
+                                   "GetMaterial",
+                                   "ListMaterials"
+                               ],
+                  "IpfcPDFExportInstructions":  [
+                                                    "FilePath",
+                                                    "Options",
+                                                    "ProfilePath"
+                                                ],
+                  "IpfcPDFOption":  [
+                                        "OptionType",
+                                        "OptionValue"
+                                    ],
+                  "IpfcPDFOptions":  [
+                                         "Count",
+                                         "GetEnumerator",
+                                         "GetValues",
+                                         "Item"
+                                     ],
+                  "IpfcPlotInstructions":  [
+                                               "FirstPage",
+                                               "LabelPlot",
+                                               "LastPage",
+                                               "OutputQuality",
+                                               "PageRangeChoice",
+                                               "PaperSize",
+                                               "PaperSizeX",
+                                               "PaperSizeY",
+                                               "PenSlew",
+                                               "PenVelocityX",
+                                               "PenVelocityY",
+                                               "PlotterName",
+                                               "SegmentedOutput",
+                                               "SeparatePlotFiles",
+                                               "UserScale"
+                                           ],
+                  "IpfcPoint":  [
+                                    "Point"
+                                ],
+                  "IpfcPoint2D":  [
+                                      "GetEnumerator",
+                                      "Item"
+                                  ],
+                  "IpfcPoint2Ds":  [
+                                       "Count",
+                                       "GetEnumerator",
+                                       "GetValues",
+                                       "Item"
+                                   ],
+                  "IpfcPoint3D":  [
+                                      "GetEnumerator",
+                                      "Item"
+                                  ],
+                  "IpfcPoint3Ds":  [
+                                       "Count",
+                                       "GetEnumerator",
+                                       "GetValues",
+                                       "Item"
+                                   ],
+                  "IpfcPointDescriptor":  [
+                                              "Point"
+                                          ],
+                  "IpfcPointDimensionSense":  [
+                                                  "PointType"
+                                              ],
+                  "IpfcPointDimSense":  [
+                                            "PointType"
+                                        ],
+                  "IpfcPointToAngleDimensionSense":  [
+                                                         "AngleOptions",
+                                                         "PointType"
+                                                     ],
+                  "IpfcPointToAngleDimSense":  [
+                                                   "Options",
+                                                   "PointType"
+                                               ],
+                  "IpfcPolygon":  [
+                                      "Vertices"
+                                  ],
+                  "IpfcPolygonDescriptor":  [
+                                                "Vertices"
+                                            ],
+                  "IpfcPopupmenu":  [
+                                        "Name"
+                                    ],
+                  "IpfcPopupmenuOptions":  [
+                                               "Helptext",
+                                               "Label",
+                                               "Name",
+                                               "PositionIndex"
+                                           ],
+                  "IpfcPrincipalAxes":  [
+                                            "GetEnumerator",
+                                            "Item"
+                                        ],
+                  "IpfcPrinterInstructions":  [
+                                                  "ModelOption",
+                                                  "PlacementOption",
+                                                  "PrinterOption",
+                                                  "WindowId"
+                                              ],
+                  "IpfcPrinterPCFOptions":  [
+                                                "ModelOption",
+                                                "PlacementOption",
+                                                "PrinterOption"
+                                            ],
+                  "IpfcPrintMdlOption":  [
+                                             "DrawFormat",
+                                             "FirstPage",
+                                             "LastPage",
+                                             "LayerName",
+                                             "LayerOnly",
+                                             "Quality",
+                                             "Segmented",
+                                             "Sheets",
+                                             "UseDrawingSize",
+                                             "UseSolidScale"
+                                         ],
+                  "IpfcPrintPlacementOption":  [
+                                                   "BottomOffset",
+                                                   "ClipPlot",
+                                                   "KeepPanzoom",
+                                                   "LabelHeight",
+                                                   "PlaceLabel",
+                                                   "Scale",
+                                                   "ShiftAllCorner",
+                                                   "SideOffset",
+                                                   "X1ClipPosition",
+                                                   "X2ClipPosition",
+                                                   "Y1ClipPosition",
+                                                   "Y2ClipPosition"
+                                               ],
+                  "IpfcPrintPrinterOption":  [
+                                                 "DeleteAfter",
+                                                 "FileName",
+                                                 "PaperSize",
+                                                 "PenTable",
+                                                 "PrintCommand",
+                                                 "PrinterType",
+                                                 "Quantity",
+                                                 "RollMedia",
+                                                 "RotatePlot",
+                                                 "SaveMethod",
+                                                 "SaveToFile",
+                                                 "SendToPrinter",
+                                                 "Slew",
+                                                 "SwHandshake",
+                                                 "UseTtf"
+                                             ],
+                  "IpfcPrintSize":  [
+                                        "Height",
+                                        "PaperSize",
+                                        "Width"
+                                    ],
+                  "IpfcProductViewExportInstructions":  [
+                                                            "PVExportOptions"
+                                                        ],
+                  "IpfcProductViewExportOptions":  [
+                                                       "PVFormat"
+                                                   ],
+                  "IpfcProjectionViewCreateInstructions":  [
+                                                               "Exploded",
+                                                               "Location",
+                                                               "ParentView"
+                                                           ],
+                  "IpfcQuilt":  [
+                                    "GetFeature",
+                                    "IsVisible",
+                                    "ListElements"
+                                ],
+                  "IpfcRasterImageExportInstructions":  [
+                                                            "DotsPerInch",
+                                                            "GetRasterType",
+                                                            "ImageDepth",
+                                                            "ImageHeight",
+                                                            "ImageWidth"
+                                                        ],
+                  "IpfcRegenInstructions":  [
+                                                "AllowFixUI",
+                                                "ForceRegen",
+                                                "FromFeat",
+                                                "RefreshModelTree",
+                                                "ResolveModeRegen",
+                                                "ResumeExcludedComponents",
+                                                "UpdateAssemblyOnly",
+                                                "UpdateInstances"
+                                            ],
+                  "IpfcRelationFunctionArgument":  [
+                                                       "IsOptional",
+                                                       "Type"
+                                                   ],
+                  "IpfcRelationFunctionArguments":  [
+                                                        "Count",
+                                                        "GetEnumerator",
+                                                        "GetValues",
+                                                        "Item"
+                                                    ],
+                  "IpfcRelationFunctionOptions":  [
+                                                      "ArgumentTypes",
+                                                      "EnableArgumentCheckMethod",
+                                                      "EnableExpressionEvaluationMethod",
+                                                      "EnableTypeChecking",
+                                                      "EnableValueAssignmentMethod"
+                                                  ],
+                  "IpfcRelationOwner":  [
+                                            "EvaluateExpression",
+                                            "Relations"
+                                        ],
+                  "IpfcReorderAfterOperation":  [
+                                                    "AfterFeat"
+                                                ],
+                  "IpfcReorderBeforeOperation":  [
+                                                     "BeforeFeat"
+                                                 ],
+                  "IpfcResumeOperation":  [
+                                              "WithParents"
+                                          ],
+                  "IpfcRetrieveExistingSimpRepInstructions":  [
+                                                                  "ExistSimpName"
+                                                              ],
+                  "IpfcRetrieveModelOptions":  [
+                                                   "AskUserAboutReps"
+                                               ],
+                  "IpfcRevolvedSurface":  [
+                                              "Profile"
+                                          ],
+                  "IpfcRevolvedSurfaceDescriptor":  [
+                                                        "Profile"
+                                                    ],
+                  "IpfcRoundFeat":  [
+                                        "IsAutoRoundMember"
+                                    ],
+                  "IpfcRuledSurface":  [
+                                           "Profile1",
+                                           "Profile2"
+                                       ],
+                  "IpfcRuledSurfaceDescriptor":  [
+                                                     "Profile1",
+                                                     "Profile2"
+                                                 ],
+                  "IpfcScreenTransform":  [
+                                              "PanX",
+                                              "PanY",
+                                              "Zoom"
+                                          ],
+                  "IpfcSelection":  [
+                                        "Depth",
+                                        "Params",
+                                        "Path",
+                                        "Point",
+                                        "SelectionString",
+                                        "SelItem",
+                                        "SelTableCell",
+                                        "SelTableSegment",
+                                        "SelView2D",
+                                        "TParam"
+                                    ],
+                  "IpfcSelectionBuffer":  [
+                                              "Contents"
+                                          ],
+                  "IpfcSelectionEvaluator":  [
+                                                 "ComputeInterference",
+                                                 "ComputeNearestCriticalDistance",
+                                                 "Selections"
+                                             ],
+                  "IpfcSelectionOptions":  [
+                                               "MaxNumSels",
+                                               "OptionKeywords"
+                                           ],
+                  "IpfcSelectionPair":  [
+                                            "Sel1",
+                                            "Sel2"
+                                        ],
+                  "IpfcSelections":  [
+                                         "Count",
+                                         "GetEnumerator",
+                                         "GetValues",
+                                         "Item"
+                                     ],
+                  "IpfcSession":  [
+                                      "CurrentSelectionBuffer",
+                                      "GetAppInfo"
+                                  ],
+                  "IpfcSheetData":  [
+                                        "Height",
+                                        "Orientation",
+                                        "SheetSize",
+                                        "Units",
+                                        "Width"
+                                    ],
+                  "IpfcSheetInfo":  [
+                                        "Height",
+                                        "Orientation",
+                                        "SheetSize",
+                                        "Units",
+                                        "Width"
+                                    ],
+                  "IpfcSheetOwner":  [
+                                         "CurrentSheetNumber",
+                                         "GetSheetBackgroundView",
+                                         "GetSheetData",
+                                         "GetSheetFormatDescr",
+                                         "GetSheetInfo",
+                                         "GetSheetScale",
+                                         "GetSheetTransform",
+                                         "GetSheetUnits",
+                                         "NumberOfSheets"
+                                     ],
+                  "IpfcShrinkwrapFacetedFormatInstructions":  [
+                                                                  "Format",
+                                                                  "FramesFile"
+                                                              ],
+                  "IpfcShrinkwrapFacetedPartInstructions":  [
+                                                                "Lightweight"
+                                                            ],
+                  "IpfcShrinkwrapMergedSolidInstructions":  [
+                                                                "AdditionalComponents"
+                                                            ],
+                  "IpfcShrinkwrapModelExportInstructions":  [
+                                                                "AssignMassProperties",
+                                                                "AutoHoleFilling",
+                                                                "DatumReferences",
+                                                                "IgnoreQuilts",
+                                                                "IgnoreSkeleton",
+                                                                "IgnoreSmallSurfaces",
+                                                                "Method",
+                                                                "Quality",
+                                                                "SmallSurfPercentage"
+                                                            ],
+                  "IpfcShrinkwrapSTLInstructions":  [
+                                                        "OutputFile"
+                                                    ],
+                  "IpfcShrinkwrapSurfaceSubsetInstructions":  [
+                                                                  "AdditionalSurfaces"
+                                                              ],
+                  "IpfcShrinkwrapVRMLInstructions":  [
+                                                         "OutputFile"
+                                                     ],
+                  "IpfcSimpRep":  [
+                                      "GetInstructions",
+                                      "GetSimpRepType"
+                                  ],
+                  "IpfcSimpRepAction":  [
+                                            "GetType"
+                                        ],
+                  "IpfcSimpRepCompItemPath":  [
+                                                  "ItemPath"
+                                              ],
+                  "IpfcSimpRepFeatItemPath":  [
+                                                  "FeatId"
+                                              ],
+                  "IpfcSimpRepInstructions":  [
+                                                  "DefaultAction",
+                                                  "IsTemporary",
+                                                  "Items"
+                                              ],
+                  "IpfcSimpRepItem":  [
+                                          "Action",
+                                          "ItemPath"
+                                      ],
+                  "IpfcSimpRepItems":  [
+                                           "Count",
+                                           "GetEnumerator",
+                                           "GetValues",
+                                           "Item"
+                                       ],
+                  "IpfcSimpReps":  [
+                                       "Count",
+                                       "GetEnumerator",
+                                       "GetValues",
+                                       "Item"
+                                   ],
+                  "IpfcSimpRepSubstitute":  [
+                                                "SubstituteData"
+                                            ],
+                  "IpfcSliceExportData":  [
+                                              "CompIds"
+                                          ],
+                  "IpfcSolid":  [
+                                    "AbsoluteAccuracy",
+                                    "EvalOutline",
+                                    "GeomOutline",
+                                    "GetActiveSimpRep",
+                                    "GetCrossSection",
+                                    "GetDefaultBody",
+                                    "GetEdgeSolidBody",
+                                    "GetFeatureById",
+                                    "GetFeatureByName",
+                                    "GetGeomRep",
+                                    "GetGraphicsRep",
+                                    "GetMassProperty",
+                                    "GetMassPropertyWithDensity",
+                                    "GetMasterRep",
+                                    "GetPrincipalUnits",
+                                    "GetSimpRep",
+                                    "GetSurfaceSolidBody",
+                                    "GetUnit",
+                                    "HasRetrievalErrors",
+                                    "IsSkeleton",
+                                    "ListCrossSections",
+                                    "ListFailedFeatures",
+                                    "ListFeaturesByType",
+                                    "ListGroups",
+                                    "ListUnits",
+                                    "ListUnitSystems",
+                                    "RelativeAccuracy"
+                                ],
+                  "IpfcSolidBodies":  [
+                                          "Count",
+                                          "GetEnumerator",
+                                          "GetValues",
+                                          "Item"
+                                      ],
+                  "IpfcSolidBody":  [
+                                        "GetBodyState",
+                                        "GetDensity",
+                                        "GetFeatures",
+                                        "GetMassProperty",
+                                        "GetOutline",
+                                        "IsConstruction",
+                                        "IsSheetmetal",
+                                        "ListSurfaces"
+                                    ],
+                  "IpfcSphericalSplineSurface":  [
+                                                     "SplineSurfaceData"
+                                                 ],
+                  "IpfcSphericalSplineSurfaceDescriptor":  [
+                                                               "SplineSurfaceData"
+                                                           ],
+                  "IpfcSpline":  [
+                                     "Points"
+                                 ],
+                  "IpfcSplineDescriptor":  [
+                                               "Points"
+                                           ],
+                  "IpfcSplinePoint":  [
+                                          "Parameter",
+                                          "Point",
+                                          "Tangent"
+                                      ],
+                  "IpfcSplinePointDimensionSense":  [
+                                                        "SplinePointIndex"
+                                                    ],
+                  "IpfcSplinePointDimSense":  [
+                                                  "SplinePointIndex"
+                                              ],
+                  "IpfcSplinePoints":  [
+                                           "Count",
+                                           "GetEnumerator",
+                                           "GetValues",
+                                           "Item"
+                                       ],
+                  "IpfcSplineSurface":  [
+                                            "Points"
+                                        ],
+                  "IpfcSplineSurfaceDescriptor":  [
+                                                      "Points"
+                                                  ],
+                  "IpfcSplineSurfacePoint":  [
+                                                 "Parameter",
+                                                 "Point",
+                                                 "UTangent",
+                                                 "UVDerivative",
+                                                 "VTangent"
+                                             ],
+                  "IpfcSplineSurfacePoints":  [
+                                                  "Count",
+                                                  "GetEnumerator",
+                                                  "GetValues",
+                                                  "Item"
+                                              ],
+                  "IpfcStdColors":  [
+                                        "Count",
+                                        "GetEnumerator",
+                                        "GetValues",
+                                        "Item"
+                                    ],
+                  "IpfcSTEP2DExportInstructions":  [
+                                                       "OptionValue"
+                                                   ],
+                  "IpfcStringOId":  [
+                                        "Name"
+                                    ],
+                  "IpfcSubstAsmRep":  [
+                                          "AsmRep"
+                                      ],
+                  "IpfcSubstitution":  [
+                                           "GetSubstType",
+                                           "SubstPath"
+                                       ],
+                  "IpfcSubstPrtRep":  [
+                                          "PartRep"
+                                      ],
+                  "IpfcSuppressOperation":  [
+                                                "AllowChildGroupMembers",
+                                                "AllowGroupMembers",
+                                                "Clip"
+                                            ],
+                  "IpfcSurface":  [
+                                      "Eval3DData",
+                                      "EvalArea",
+                                      "EvalDiameter",
+                                      "EvalMaximum",
+                                      "EvalMinimum",
+                                      "EvalParameters",
+                                      "EvalPrincipalCurv",
+                                      "GetFeature",
+                                      "GetNURBSRepresentation",
+                                      "GetOrientation",
+                                      "GetSurfaceDescriptor",
+                                      "GetSurfaceType",
+                                      "GetUVExtents",
+                                      "GetXYZExtents",
+                                      "IsVisible",
+                                      "ListContours",
+                                      "ListSameSurfaces",
+                                      "OwnerQuilt"
+                                  ],
+                  "IpfcSurfaceDerivative1":  [
+                                                 "GetEnumerator",
+                                                 "Item"
+                                             ],
+                  "IpfcSurfaceDerivative2":  [
+                                                 "GetEnumerator",
+                                                 "Item"
+                                             ],
+                  "IpfcSurfaceDescriptor":  [
+                                                "Extents",
+                                                "GetSurfaceType",
+                                                "Orientation"
+                                            ],
+                  "IpfcSurfaceDescriptors":  [
+                                                 "Count",
+                                                 "GetEnumerator",
+                                                 "GetValues",
+                                                 "Item"
+                                             ],
+                  "IpfcSurfaceExtents":  [
+                                             "UVExtents",
+                                             "XYZExtents"
+                                         ],
+                  "IpfcSurfaces":  [
+                                       "Count",
+                                       "GetEnumerator",
+                                       "GetValues",
+                                       "Item"
+                                   ],
+                  "IpfcSurfXYZData":  [
+                                          "Derivative1",
+                                          "Derivative2",
+                                          "FirstDerivative",
+                                          "Normal",
+                                          "Params",
+                                          "Point",
+                                          "SecondDerivative"
+                                      ],
+                  "IpfcSymbolDefAttachment":  [
+                                                  "AttachmentParam",
+                                                  "AttachmentPoint",
+                                                  "EntityId",
+                                                  "Type"
+                                              ],
+                  "IpfcSymbolDefAttachments":  [
+                                                   "Count",
+                                                   "GetEnumerator",
+                                                   "GetValues",
+                                                   "Item"
+                                               ],
+                  "IpfcTable":  [
+                                    "GetCellComponentModel",
+                                    "GetCellNote",
+                                    "GetColumnCount",
+                                    "GetColumnSize",
+                                    "GetInfo",
+                                    "GetRowCount",
+                                    "GetRowSize",
+                                    "GetSegmentCount",
+                                    "GetSegmentSheet",
+                                    "GetText",
+                                    "IsCommentCell"
+                                ],
+                  "IpfcTableCell":  [
+                                        "ColumnNumber",
+                                        "RowNumber"
+                                    ],
+                  "IpfcTableCreateInstructions":  [
+                                                      "ColumnData",
+                                                      "Origin",
+                                                      "RowHeights",
+                                                      "SizeType"
+                                                  ],
+                  "IpfcTableInfo":  [
+                                        "CharHeight",
+                                        "CharWidth",
+                                        "NumberOfColumns",
+                                        "NumberOfRows",
+                                        "Origin",
+                                        "Outline",
+                                        "Rotation",
+                                        "SegCharHeight"
+                                    ],
+                  "IpfcTableOwner":  [
+                                         "GetTable",
+                                         "ListTables"
+                                     ],
+                  "IpfcTableRetrieveInstructions":  [
+                                                        "FileName",
+                                                        "Path",
+                                                        "Position",
+                                                        "ReferenceRep",
+                                                        "Version"
+                                                    ],
+                  "IpfcTables":  [
+                                     "Count",
+                                     "GetEnumerator",
+                                     "GetValues",
+                                     "Item"
+                                 ],
+                  "IpfcTabulatedCylinder":  [
+                                                "Profile"
+                                            ],
+                  "IpfcTabulatedCylinderDescriptor":  [
+                                                          "Profile"
+                                                      ],
+                  "IpfcTangentIndexDimensionSense":  [
+                                                         "TangentIndex"
+                                                     ],
+                  "IpfcTangentIndexDimSense":  [
+                                                   "TangentIndex"
+                                               ],
+                  "IpfcText":  [
+                                   "Point",
+                                   "Style",
+                                   "TextString"
+                               ],
+                  "IpfcTextDescriptor":  [
+                                             "Point",
+                                             "Style",
+                                             "TextString"
+                                         ],
+                  "IpfcTextReference":  [
+                                            "TextIndexNumber",
+                                            "TextLineNumber",
+                                            "TextRefNote"
+                                        ],
+                  "IpfcTextStyle":  [
+                                        "Angle",
+                                        "FontName",
+                                        "Height",
+                                        "IsMirrored",
+                                        "IsUnderlined",
+                                        "SlantAngle",
+                                        "Thickness",
+                                        "WidthFactor"
+                                    ],
+                  "IpfcTorus":  [
+                                    "Radius1",
+                                    "Radius2"
+                                ],
+                  "IpfcTorusDescriptor":  [
+                                              "Radius1",
+                                              "Radius2"
+                                          ],
+                  "IpfcTransform3D":  [
+                                          "GetOrigin",
+                                          "GetXAxis",
+                                          "GetYAxis",
+                                          "GetZAxis",
+                                          "Matrix"
+                                      ],
+                  "IpfcTransform3Ds":  [
+                                           "Count",
+                                           "GetEnumerator",
+                                           "GetValues",
+                                           "Item"
+                                       ],
+                  "IpfcTransformedSurface":  [
+                                                 "CoordSys"
+                                             ],
+                  "IpfcTransformedSurfaceDescriptor":  [
+                                                           "CoordSys"
+                                                       ],
+                  "IpfcTriangulationInstructions":  [
+                                                        "AngleControl",
+                                                        "ChordHeight",
+                                                        "FacetControlOptions",
+                                                        "StepSize"
+                                                    ],
+                  "IpfcUDFAssemblyIntersection":  [
+                                                      "ComponentPath",
+                                                      "InstanceNames",
+                                                      "VisibilityLevel"
+                                                  ],
+                  "IpfcUDFAssemblyIntersections":  [
+                                                       "Count",
+                                                       "GetEnumerator",
+                                                       "GetValues",
+                                                       "Item"
+                                                   ],
+                  "IpfcUDFCustomCreateInstructions":  [
+                                                          "AssemblyReference",
+                                                          "DependencyType",
+                                                          "DimDisplayType",
+                                                          "ExtReferences",
+                                                          "InstanceName",
+                                                          "Intersections",
+                                                          "Orientations",
+                                                          "Quadrants",
+                                                          "References",
+                                                          "Scale",
+                                                          "ScaleType",
+                                                          "VariantValues"
+                                                      ],
+                  "IpfcUDFDimension":  [
+                                           "UDFDimensionName"
+                                       ],
+                  "IpfcUDFDimensions":  [
+                                            "Count",
+                                            "GetEnumerator",
+                                            "GetValues",
+                                            "Item"
+                                        ],
+                  "IpfcUDFExternalReference":  [
+                                                   "ExternalReferenceModel"
+                                               ],
+                  "IpfcUDFExternalReferences":  [
+                                                    "Count",
+                                                    "GetEnumerator",
+                                                    "GetValues",
+                                                    "Item"
+                                                ],
+                  "IpfcUDFGroupCreateInstructions":  [
+                                                         "Name",
+                                                         "ShowModifyNCSeqMenu",
+                                                         "ShowUDFEditMenu",
+                                                         "TurnOffFixModelUI",
+                                                         "TurnOffUDFRedefineMenu",
+                                                         "UseExistingTools"
+                                                     ],
+                  "IpfcUDFOrientations":  [
+                                              "Count",
+                                              "GetEnumerator",
+                                              "GetValues",
+                                              "Item"
+                                          ],
+                  "IpfcUDFReference":  [
+                                           "IsExternal",
+                                           "PromptForReference",
+                                           "ReferenceItem"
+                                       ],
+                  "IpfcUDFReferences":  [
+                                            "Count",
+                                            "GetEnumerator",
+                                            "GetValues",
+                                            "Item"
+                                        ],
+                  "IpfcUDFVariantDimension":  [
+                                                  "DimensionValue"
+                                              ],
+                  "IpfcUDFVariantPatternParam":  [
+                                                     "PatternParam"
+                                                 ],
+                  "IpfcUDFVariantValue":  [
+                                              "GetType",
+                                              "Name"
+                                          ],
+                  "IpfcUDFVariantValues":  [
+                                               "Count",
+                                               "GetEnumerator",
+                                               "GetValues",
+                                               "Item"
+                                           ],
+                  "IpfcUnit":  [
+                                   "ConversionFactor",
+                                   "Expression",
+                                   "IsStandard",
+                                   "Name",
+                                   "ReferenceUnit",
+                                   "Type"
+                               ],
+                  "IpfcUnitConversionFactor":  [
+                                                   "Offset",
+                                                   "Scale"
+                                               ],
+                  "IpfcUnitConversionOptions":  [
+                                                    "DimensionOption",
+                                                    "IgnoreParamUnits"
+                                                ],
+                  "IpfcUnits":  [
+                                    "Count",
+                                    "GetEnumerator",
+                                    "GetValues",
+                                    "Item"
+                                ],
+                  "IpfcUnitSystem":  [
+                                         "GetUnit",
+                                         "IsStandard",
+                                         "Name",
+                                         "Type"
+                                     ],
+                  "IpfcUnitSystems":  [
+                                          "Count",
+                                          "GetEnumerator",
+                                          "GetValues",
+                                          "Item"
+                                      ],
+                  "IpfcUnsupportedAttachment":  [
+                                                    "AttachmentPoint"
+                                                ],
+                  "IpfcUploadBaseOptions":  [
+                                                "AutoresolveOption",
+                                                "DefaultFolder",
+                                                "NonDefaultFolderAssignments"
+                                            ],
+                  "IpfcUVOutline":  [
+                                        "GetEnumerator",
+                                        "Item"
+                                    ],
+                  "IpfcUVParams":  [
+                                       "GetEnumerator",
+                                       "Item"
+                                   ],
+                  "IpfcUVParamsSequence":  [
+                                               "Count",
+                                               "GetEnumerator",
+                                               "GetValues",
+                                               "Item"
+                                           ],
+                  "IpfcUVVector":  [
+                                       "GetEnumerator",
+                                       "Item"
+                                   ],
+                  "IpfcVector2D":  [
+                                       "GetEnumerator",
+                                       "Item"
+                                   ],
+                  "IpfcVector3D":  [
+                                       "GetEnumerator",
+                                       "Item"
+                                   ],
+                  "IpfcVector3Ds":  [
+                                        "Count",
+                                        "GetEnumerator",
+                                        "GetValues",
+                                        "Item"
+                                    ],
+                  "IpfcView":  [
+                                   "IsCurrent",
+                                   "Name",
+                                   "Transform"
+                               ],
+                  "IpfcView2D":  [
+                                     "Display",
+                                     "GetIsScaleUserdefined",
+                                     "GetSheetNumber",
+                                     "GetSimpRep",
+                                     "GetTransform",
+                                     "IsBackground",
+                                     "IsViewdisplayLayerDependent",
+                                     "Name",
+                                     "Outline",
+                                     "Scale"
+                                 ],
+                  "IpfcView2DCreateInstructions":  [
+                                                       "GetType"
+                                                   ],
+                  "IpfcView2Ds":  [
+                                      "Count",
+                                      "GetEnumerator",
+                                      "GetValues",
+                                      "Item"
+                                  ],
+                  "IpfcViewDisplay":  [
+                                          "CableStyle",
+                                          "RemoveQuiltHiddenLines",
+                                          "ShowConceptModel",
+                                          "ShowWeldXSection",
+                                          "Style",
+                                          "TangentStyle"
+                                      ],
+                  "IpfcViewOwner":  [
+                                        "GetCurrentView",
+                                        "GetCurrentViewTransform",
+                                        "GetView",
+                                        "ListViews"
+                                    ],
+                  "IpfcViews":  [
+                                    "Count",
+                                    "GetEnumerator",
+                                    "GetValues",
+                                    "Item"
+                                ],
+                  "IpfcVRMLDirectExportInstructions":  [
+                                                           "InputFile"
+                                                       ],
+                  "IpfcVRMLExportInstructions":  [
+                                                     "OutputFile"
+                                                 ],
+                  "IpfcWindow":  [
+                                     "GetBrowserSize",
+                                     "GetId",
+                                     "GetURL",
+                                     "GraphicsAreaHeight",
+                                     "GraphicsAreaWidth",
+                                     "Height",
+                                     "ScreenTransform",
+                                     "Width",
+                                     "XPos",
+                                     "YPos"
+                                 ],
+                  "IpfcWindows":  [
+                                      "Count",
+                                      "GetEnumerator",
+                                      "GetValues"
+                                  ],
+                  "IpfcWSExportOptions":  [
+                                              "IncludeSecondaryContent"
+                                          ],
+                  "IpfcWSImportExportMessage":  [
+                                                    "Description",
+                                                    "FileName",
+                                                    "MessageType",
+                                                    "Resolution",
+                                                    "Succeeded"
+                                                ],
+                  "IpfcWSImportExportMessages":  [
+                                                     "Count",
+                                                     "GetEnumerator",
+                                                     "GetValues",
+                                                     "Item"
+                                                 ],
+                  "IpfcXBadArgument":  [
+                                           "ArgumentName"
+                                       ],
+                  "IpfcXBadGetArgValue":  [
+                                              "Type"
+                                          ],
+                  "IpfcXBadGetExternalData":  [
+                                                  "Type"
+                                              ],
+                  "IpfcXBadGetParamValue":  [
+                                                "ValueType"
+                                            ],
+                  "IpfcXBadOutlineExcludeType":  [
+                                                     "Type"
+                                                 ],
+                  "IpfcXCannotAccess":  [
+                                            "VariableName"
+                                        ],
+                  "IpfcXCompatibilityNotSet":  [
+                                                   "MethodName"
+                                               ],
+                  "IpfcXInAMethod":  [
+                                         "MethodName"
+                                     ],
+                  "IpfcXInvalidEnumValue":  [
+                                                "Name",
+                                                "Value"
+                                            ],
+                  "IpfcXInvalidFileName":  [
+                                               "FileName"
+                                           ],
+                  "IpfcXInvalidFileType":  [
+                                               "Extension"
+                                           ],
+                  "IpfcXJLinkApplicationException":  [
+                                                         "ExceptionDescription"
+                                                     ],
+                  "IpfcXJLinkTaskExists":  [
+                                               "TaskId"
+                                           ],
+                  "IpfcXJLinkTaskNotFound":  [
+                                                 "TaskId"
+                                             ],
+                  "IpfcXMethodForbidden":  [
+                                               "MethodName"
+                                           ],
+                  "IpfcXMethodNotLicensed":  [
+                                                 "MethodName"
+                                             ],
+                  "IpfcXNumberTooLarge":  [
+                                              "MaxValue",
+                                              "Value"
+                                          ],
+                  "IpfcXPFC":  [
+                                   "Message"
+                               ],
+                  "IpfcXProdevError":  [
+                                           "DevelopFunctionName",
+                                           "ErrorCode"
+                                       ],
+                  "IpfcXSection":  [
+                                       "GetName",
+                                       "GetXSecType"
+                                   ],
+                  "IpfcXSections":  [
+                                        "Count",
+                                        "GetEnumerator",
+                                        "GetValues",
+                                        "Item"
+                                    ],
+                  "IpfcXSecType":  [
+                                       "GetObjectType",
+                                       "GetType"
+                                   ],
+                  "IpfcXSequenceTooLong":  [
+                                               "MaxLength"
+                                           ],
+                  "IpfcXStringTooLong":  [
+                                             "MaxLength",
+                                             "String"
+                                         ],
+                  "IpfcXToolkitCheckoutConflict":  [
+                                                       "ConflictDescription"
+                                                   ],
+                  "IpfcXToolkitDllInitializeFailed":  [
+                                                          "UserInitializeMessage",
+                                                          "UserInitializeReturn"
+                                                      ],
+                  "IpfcXToolkitDrawingCreateErrors":  [
+                                                          "Errors"
+                                                      ],
+                  "IpfcXToolkitError":  [
+                                            "GetErrorCode",
+                                            "ToolkitFunctionName"
+                                        ],
+                  "IpfcXUnknownModelExtension":  [
+                                                     "Extension"
+                                                 ],
+                  "IpfcXUnusedValue":  [
+                                           "Value"
+                                       ]
+              }
+}
